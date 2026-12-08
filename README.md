@@ -4,7 +4,7 @@ A small, fast blog for offensive-security writeups: retired Hack The Box
 machines, web-exploitation notes, and methodology. Built with Next.js (App
 Router) + a static Markdown pipeline.
 
-**Live:** _add your Vercel URL here after the first deploy_
+**Live:** https://unixkarma-security.vercel.app
 
 ## Stack
 
