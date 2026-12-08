@@ -1,8 +1,13 @@
 import Link from "next/link";
 import { getAllPosts } from "@/lib/posts";
+import { featuredVideoIds, videoGroups } from "@/lib/videos";
 
 export default function Home() {
   const posts = getAllPosts().slice(0, 5);
+  const allVideos = videoGroups.flatMap((g) => g.videos);
+  const featured = featuredVideoIds
+    .map((id) => allVideos.find((v) => v.id === id))
+    .filter((v) => v !== undefined);
 
   return (
     <div className="space-y-14">
@@ -12,7 +17,7 @@ export default function Home() {
           Nicolas Bohorquez
         </h1>
         <p className="text-lg text-[var(--muted)]">
-          Software Developer &amp; Cybersecurity Specialist. I build full-stack
+          Full-stack developer with a security background. I build full-stack
           web products with Django, Next.js and React — and I break things for
           fun on Hack The Box.
         </p>
@@ -39,6 +44,9 @@ export default function Home() {
           <Link href="/writeups" className="accent hover:underline">
             Read the writeups →
           </Link>
+          <Link href="/videos" className="accent hover:underline">
+            Watch the videos →
+          </Link>
           <a
             href="https://github.com/unixkarma"
             target="_blank"
@@ -48,7 +56,7 @@ export default function Home() {
             GitHub
           </a>
           <a
-            href="mailto:bohooobo@gmail.com"
+            href="mailto:nicokernelpanic@gmail.com"
             className="text-[var(--muted)] hover:text-[var(--text)]"
           >
             Email
@@ -94,6 +102,35 @@ export default function Home() {
             ))}
           </ul>
         )}
+      </section>
+
+      <section className="space-y-5">
+        <div className="flex items-baseline justify-between">
+          <h2 className="font-mono text-sm accent">$ ls ./videos</h2>
+          <Link
+            href="/videos"
+            className="text-sm text-[var(--muted)] hover:text-[var(--text)]"
+          >
+            all →
+          </Link>
+        </div>
+        <p className="text-sm text-[var(--muted)]">
+          Security explained on YouTube, in Spanish.
+        </p>
+        <ul className="divide-y divide-[var(--border)]">
+          {featured.map((v) => (
+            <li key={v.id} className="py-3">
+              <a
+                href={`https://youtu.be/${v.id}`}
+                target="_blank"
+                rel="noreferrer"
+                className="font-medium hover:underline"
+              >
+                {v.title}
+              </a>
+            </li>
+          ))}
+        </ul>
       </section>
     </div>
   );

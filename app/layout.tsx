@@ -42,6 +42,9 @@ export default function RootLayout({
               <Link href="/writeups" className="hover:text-[var(--text)]">
                 Writeups
               </Link>
+              <Link href="/videos" className="hover:text-[var(--text)]">
+                Videos
+              </Link>
               <a
                 href="https://github.com/unixkarma"
                 target="_blank"
