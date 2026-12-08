@@ -9,16 +9,8 @@ export const videoGroups: VideoGroup[] = [
     "title": "Networking",
     "videos": [
       {
-        "id": "iiwVI5W_5vk",
-        "title": "EL MODELO TCP/IP PARA HACKERS (Modelo OSI)"
-      },
-      {
         "id": "TlBln-of-Ds",
         "title": "TCP vs UDP: Diferencias clave entre los dos protocolos"
-      },
-      {
-        "id": "-L96KMfz7Lo",
-        "title": "TCP para HACKERS: Three Way Handshake EXPLICADO"
       },
       {
         "id": "IEDUD4I8tz0",
@@ -29,18 +21,6 @@ export const videoGroups: VideoGroup[] = [
   {
     "title": "Cryptography",
     "videos": [
-      {
-        "id": "e_DcdH_Pp9A",
-        "title": "Criptografía para HACKERS: Introducción"
-      },
-      {
-        "id": "oMc7EAiHsQ0",
-        "title": "Criptografía para HACKERS: Cifrado Simétrico"
-      },
-      {
-        "id": "FPtWResnPec",
-        "title": "Criptografía Para HACKERS #3: Cifrado Asimétrico"
-      },
       {
         "id": "ls0dlcv_-4o",
         "title": "Criptografía #4: Funciones Hash EXPLICADAS"
@@ -169,20 +149,12 @@ export const videoGroups: VideoGroup[] = [
       {
         "id": "b3UIATOmFVk",
         "title": "OPSEC: Vuélvete invisible dentro del internet"
-      },
-      {
-        "id": "Kn8N6MdluX0",
-        "title": "Guía Práctica: Cómo Convertirte en un Hacker"
       }
     ]
   },
   {
     "title": "Hacking stories",
     "videos": [
-      {
-        "id": "-cFELrf5gkY",
-        "title": "Cómo Capturaron al Admin del Foro Hacker Mas Conocido"
-      },
       {
         "id": "48CF01CNo1w",
         "title": "El hackeo que arruinó fin de año..."
@@ -200,16 +172,8 @@ export const videoGroups: VideoGroup[] = [
         "title": "SIMCARTEL: 40,000 TARJETAS SIM CONFISCADAS"
       },
       {
-        "id": "fKe1LPbqHkA",
-        "title": "GRANJEROS HACKERS: Superando Limitaciones Injustas"
-      },
-      {
         "id": "NHxNBUjRuXw",
         "title": "Hackeó la NASA en busca de OVNIS"
-      },
-      {
-        "id": "XKrJFk1Yb9w",
-        "title": "Sabu: ¿Maestro Hacker o Traidor?"
       },
       {
         "id": "RZYv-IWtYno",
@@ -224,4 +188,4 @@ export const videoGroups: VideoGroup[] = [
 ];
 
 // Shown on the home page: the most-watched ones.
-export const featuredVideoIds = ["iiwVI5W_5vk", "b3UIATOmFVk", "-cFELrf5gkY"];
+export const featuredVideoIds = ["b3UIATOmFVk", "_6e1xEDmZB0", "OZYyCCmLYa0"];
