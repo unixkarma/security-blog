@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import YouTubeCard from "@/components/YouTubeCard";
 import { CHANNEL_URL, videoGroups } from "@/lib/videos";
 
 export const metadata: Metadata = {
@@ -30,20 +31,11 @@ export default function VideosPage() {
       {videoGroups.map((group) => (
         <section key={group.title} className="space-y-3">
           <h2 className="font-mono text-sm accent">{group.title}</h2>
-          <ul className="space-y-1.5">
+          <div className="grid gap-6 sm:grid-cols-2">
             {group.videos.map((v) => (
-              <li key={v.id}>
-                <a
-                  href={`https://youtu.be/${v.id}`}
-                  target="_blank"
-                  rel="noreferrer"
-                  className="hover:text-[var(--text)] text-[var(--muted)]"
-                >
-                  {v.title}
-                </a>
-              </li>
+              <YouTubeCard key={v.id} video={v} />
             ))}
-          </ul>
+          </div>
         </section>
       ))}
     </div>

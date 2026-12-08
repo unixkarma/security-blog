@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { getAllPosts } from "@/lib/posts";
+import YouTubeCard from "@/components/YouTubeCard";
 import { featuredVideoIds, videoGroups } from "@/lib/videos";
 
 export default function Home() {
@@ -117,20 +118,11 @@ export default function Home() {
         <p className="text-sm text-[var(--muted)]">
           Security explained on YouTube, in Spanish.
         </p>
-        <ul className="divide-y divide-[var(--border)]">
+        <div className="grid gap-4 sm:grid-cols-3">
           {featured.map((v) => (
-            <li key={v.id} className="py-3">
-              <a
-                href={`https://youtu.be/${v.id}`}
-                target="_blank"
-                rel="noreferrer"
-                className="font-medium hover:underline"
-              >
-                {v.title}
-              </a>
-            </li>
+            <YouTubeCard key={v.id} video={v} />
           ))}
-        </ul>
+        </div>
       </section>
     </div>
   );
